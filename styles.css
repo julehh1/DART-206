@@ -80,22 +80,22 @@ h4 {
     justify-content: space-between;
     align-items: center;
 
-    padding: 24px 40px;
+    padding: 12px 40px;
 }
 
 .logo {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 10px;
 
     color: #FFF;
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 700;
 }
 
 .logo img {
-    width: 42px;
-    height: auto;
+    width: 80px;
+    height: 70px;
 }
 
 .nav-links {
@@ -106,7 +106,7 @@ h4 {
 
 .nav-links a {
     color: #FFF;
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 500;
 
     transition: opacity 0.2s ease;
