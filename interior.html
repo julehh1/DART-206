@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="interior.css">
 
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="timeline-popups.js" defer></script>
 </head>
 
 <body>
@@ -63,21 +64,27 @@
                 <span>1996-2004</span>
                 <div class="dot">01</div>
                 <h3>Experimental Era</h3>
-                <img src="images/dance_baby.jpg" alt="Dancing Baby meme">
+                <button type="button" class="timeline-image-trigger" aria-label="Open details for Dancing Baby meme" data-description="Add description here.">
+                    <img src="images/dance_baby.jpg" alt="Dancing Baby meme">
+                </button>
             </div>
 
             <div class="era">
                 <span>2005-2009</span>
                 <div class="dot">02</div>
                 <h3>Classic Era</h3>
-                <img src="images/rickroll.png" alt="Rickroll meme">
+                <button type="button" class="timeline-image-trigger" aria-label="Open details for Rickroll meme" data-description="Add description here.">
+                    <img src="images/rickroll.png" alt="Rickroll meme">
+                </button>
             </div>
 
             <div class="era">
                 <span>2010-2012</span>
                 <div class="dot">03</div>
                 <h3>Rage Comic Era</h3>
-                <img src="images/rage_comic.png" alt="Rage comic">
+                <button type="button" class="timeline-image-trigger" aria-label="Open details for Rage comic" data-description="Add description here.">
+                    <img src="images/rage_comic.png" alt="Rage comic">
+                </button>
             </div>
 
             </div>
@@ -88,28 +95,36 @@
                 <span>2013-2016</span>
                 <div class="dot">04</div>
                 <h3>Dank Era</h3>
-                <img src="images/harambe_img.png" alt="Harambe meme">
+                <button type="button" class="timeline-image-trigger" aria-label="Open details for Harambe meme" data-description="Add description here.">
+                    <img src="images/harambe_img.png" alt="Harambe meme">
+                </button>
             </div>
 
             <div class="era">
                 <span>2017-2019</span>
                 <div class="dot">05</div>
                 <h3>Surreal Era</h3>
-                <img src="images/knuckles_image.png" alt="Ugandan Knuckles meme">
+                <button type="button" class="timeline-image-trigger" aria-label="Open details for Ugandan Knuckles meme" data-description="Add description here.">
+                    <img src="images/knuckles_image.png" alt="Ugandan Knuckles meme">
+                </button>
             </div>
 
             <div class="era">
                 <span>2020-2022</span>
                 <div class="dot">06</div>
                 <h3>Post-Irony Era</h3>
-                <img src="images/yes_image.png" alt="Yes Chad meme">
+                <button type="button" class="timeline-image-trigger" aria-label="Open details for Yes Chad meme" data-description="Add description here.">
+                    <img src="images/yes_image.png" alt="Yes Chad meme">
+                </button>
             </div>
 
             <div class="era">
                 <span>2023-Current</span>
                 <div class="dot">07</div>
                 <h3>Brainrot Era</h3>
-                <img src="images/johnpork.png" alt="John Pork meme">
+                <button type="button" class="timeline-image-trigger" aria-label="Open details for John Pork meme" data-description="Add description here.">
+                    <img src="images/johnpork.png" alt="John Pork meme">
+                </button>
             </div>
 
             </div>
@@ -177,6 +192,15 @@
 <footer>
     © Museum of Forgotten Internet Culture, 2026
 </footer>
+
+<dialog class="timeline-dialog" aria-labelledby="timeline-dialog-title">
+    <div class="timeline-dialog-header">
+        <h2 id="timeline-dialog-title">Image details</h2>
+        <button type="button" class="timeline-dialog-close" aria-label="Close popup">X</button>
+    </div>
+    <img class="timeline-dialog-image" src="" alt="">
+    <p class="timeline-dialog-description">Add description here.</p>
+</dialog>
 
 </body>
 </html>

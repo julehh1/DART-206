@@ -139,13 +139,9 @@
     margin-bottom: 20px;
 }
 
-.era img {
+.timeline-image-trigger {
     width: 100px;
     height: 100px;
-
-    object-fit: cover;
-
-    border: 3px solid #111;
 }
 
 /* =============HIGHLIGHTS================== */
@@ -339,7 +335,7 @@
         column-gap: 12px;
     }
 
-    .era img {
+    .timeline-image-trigger {
         width: clamp(64px, 17vw, 88px);
         height: auto;
         aspect-ratio: 1;
