@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost Social Networks</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/home.css">
+    <style>
+        .hero {
+            background-image:
+                linear-gradient(rgba(255,255,255,.55), rgba(255,255,255,.55)),
+                url('../images/myspace.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    </style>
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="../timeline-popups.js" defer></script>
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <img src="../images/icon1.png" alt="Museum Logo">
+            <span>Museum of Forgotten Internet Culture</span>
+        </a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="interior.html">Timeline</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#exhibits">Exhibits</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Lost Social Networks</h1>
+            <p>Discover platforms that once defined internet culture and have since disappeared.</p>
+            <a href="#exhibits" class="retro-btn">Step inside ↓</a>
+        </div>
+        <img src="../images/myspace.jpg" alt="MySpace" class="hero-pepe">
+    </section>
+
+    <section class="section" id="exhibits">
+        <h2 class="section-title">Social Network Exhibits</h2>
+        <p class="section-body">From customizable profiles to early status updates, these platforms built the first online communities.</p>
+        <div class="card-grid">
+            <article class="card">
+                <img src="../images/myspace.jpg" alt="MySpace">
+                <h3>MySpace</h3>
+                <p>The customizable profile era — top 8 friends, auto-playing songs, and HTML-driven personal pages.</p>
+                <button type="button" class="retro-btn">View Exhibit →</button>
+            </article>
+            <article class="card">
+                <img src="../images/aolimage.jpg" alt="AOL">
+                <h3>AOL Instant Messenger</h3>
+                <p>Away messages, buddy lists, and the sound of a dial-up connection welcoming you online.</p>
+                <button type="button" class="retro-btn">View Exhibit →</button>
+            </article>
+            <article class="card">
+                <img src="../images/club_penguin.png" alt="Club Penguin">
+                <h3>Club Penguin</h3>
+                <p>A social virtual world where penguins chatted, played, and built friendships before social media dominated.</p>
+                <button type="button" class="retro-btn">View Exhibit →</button>
+            </article>
+            <article class="card">
+                <img src="../images/meme_cluster.png" alt="Early Social Web">
+                <h3>Early Community Forums</h3>
+                <p>LiveJournal, Xanga, and early forums where niche communities found their voice online.</p>
+                <button type="button" class="retro-btn">View Exhibit →</button>
+            </article>
+        </div>
+    </section>
+
+    <section class="section about-section" id="about">
+        <div class="about-text">
+            <h2 class="section-title">Why Preserve These Platforms?</h2>
+            <p>Social networks rise and fall, taking memories, connections, and digital history with them. This exhibit preserves the platforms that taught a generation how to share, connect, and belong online.</p>
+        </div>
+        <div class="about-graphics">
+            <img src="../images/pixelstar.png" alt="Pixel Star" class="star">
+            <img src="../images/oldinternet.png" alt="Old Internet" class="oldinternet">
+        </div>
+    </section>
+
+    <footer> © Museum of Forgotten Internet Culture, 2026</footer>
+    <dialog class="timeline-dialog" aria-labelledby="timeline-dialog-title">
+        <div class="timeline-dialog-header">
+            <h2 id="timeline-dialog-title">Image details</h2>
+            <button type="button" class="timeline-dialog-close" aria-label="Close popup">X</button>
+        </div>
+        <img class="timeline-dialog-image" src="" alt="">
+        <p class="timeline-dialog-description">Add description here.</p>
+    </dialog>
+</body>
+</html>

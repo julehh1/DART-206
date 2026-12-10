@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internet Games That Raised a Generation</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/home.css">
+    <style>
+        .hero {
+            background-image:
+                linear-gradient(rgba(255,255,255,.55), rgba(255,255,255,.55)),
+                url('../images/club_penguin.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    </style>
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="../timeline-popups.js" defer></script>
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <img src="../images/icon1.png" alt="Museum Logo">
+            <span>Museum of Forgotten Internet Culture</span>
+        </a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="interior.html">Timeline</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#exhibits">Exhibits</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Internet Games That Raised a Generation</h1>
+            <p>A look back at browser-based worlds that shaped online communities and childhoods.</p>
+            <a href="#exhibits" class="retro-btn">Step inside ↓</a>
+        </div>
+        <img src="../images/club_penguin.png" alt="Club Penguin" class="hero-pepe">
+    </section>
+
+    <section class="section" id="exhibits">
+        <h2 class="section-title">Browser Game Exhibits</h2>
+        <p class="section-body">From virtual pets to pixelated kingdoms, these games defined a generation of online play.</p>
+        <div class="card-grid">
+            <article class="card">
+                <img src="../images/club_penguin.png" alt="Club Penguin">
+                <h3>Club Penguin</h3>
+                <p>The snowy virtual world where millions of penguins socialized, played mini-games, and built online friendships.</p>
+                <button type="button" class="retro-btn">View Exhibit →</button>
+            </article>
+            <article class="card">
+                <img src="../images/dance_baby.jpg" alt="Dancing Baby">
+                <h3>Early Browser Games</h3>
+                <p>Simple Flash and Java games that turned early web browsers into playgrounds.</p>
+                <button type="button" class="retro-btn">View Exhibit →</button>
+            </article>
+            <article class="card">
+                <img src="../images/pixelstar.png" alt="Pixel Star">
+                <h3>Neopets</h3>
+                <p>A virtual pet site that combined collecting, battling, and a bustling player-run economy.</p>
+                <button type="button" class="retro-btn">View Exhibit →</button>
+            </article>
+            <article class="card">
+                <img src="../images/meme_cluster.png" alt="Game Collection">
+                <h3>Flash Game Portals</h3>
+                <p>Miniclip, Addicting Games, and Newgrounds — the destinations that introduced a generation to browser gaming.</p>
+                <button type="button" class="retro-btn">View Exhibit →</button>
+            </article>
+        </div>
+    </section>
+
+    <section class="section about-section" id="about">
+        <div class="about-text">
+            <h2 class="section-title">Why Preserve These Games?</h2>
+            <p>When Flash was discontinued and servers shut down, entire worlds disappeared overnight. This exhibit documents the games that shaped how a generation played, socialized, and created online.</p>
+        </div>
+        <div class="about-graphics">
+            <img src="../images/pixelstar.png" alt="Pixel Star" class="star">
+            <img src="../images/oldinternet.png" alt="Old Internet" class="oldinternet">
+        </div>
+    </section>
+
+    <footer> © Museum of Forgotten Internet Culture, 2026</footer>
+    <dialog class="timeline-dialog" aria-labelledby="timeline-dialog-title">
+        <div class="timeline-dialog-header">
+            <h2 id="timeline-dialog-title">Image details</h2>
+            <button type="button" class="timeline-dialog-close" aria-label="Close popup">X</button>
+        </div>
+        <img class="timeline-dialog-image" src="" alt="">
+        <p class="timeline-dialog-description">Add description here.</p>
+    </dialog>
+</body>
+</html>
