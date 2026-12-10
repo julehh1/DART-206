@@ -1,77 +1,96 @@
 /* ======================= HERO ======================= */
+
 .hero-main {
-    background-image: url("../images/social_bg.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background: #FFD3B6;
+
     display: flex;
-    flex-direction: row;
-    justify-content: flex-start;
-    align-items: flex-start;
+    justify-content: space-between;
+    align-items: center;
+
     padding: 50px 60px;
     min-height: 500px;
+
     gap: 60px;
 }
+
 .meme-collage {
     flex: 1;
 }
+
 .meme-collage img {
     width: 100%;
     max-width: 700px;
     border: 4px solid #111111;
     box-shadow: 8px 8px 0 #111111;
 }
+
 .hero-text {
     flex: 0 1 600px;
-    text-align: left;
+    text-align: right;
 }
+
 .hero-text h1 {
     font-size: clamp(3rem, 6vw, 5.5rem);
     line-height: 1;
     margin-bottom: 24px;
+
     text-shadow: 5px 5px 0 white;
 }
+
 .hero-text p {
     font-size: 24px;
     margin-bottom: 32px;
     max-width: 600px;
+    margin-left: auto;
 }
+
 .hero-text .retro-btn {
     width: fit-content;
+    margin-left: auto;
 }
+
 /* ======================= INTRO ======================= */
+
 .intro {
     padding: 60px 60px 40px;
 }
+
 .intro-content {
     max-width: 720px;
-    margin: 0;
-    text-align: left;
+    margin: 0 auto;
+    text-align: center;
 }
+
 .intro h3 {
     font-size: clamp(1.75rem, 4vw, 2.5rem);
     margin-bottom: 16px;
 }
+
 .intro p {
     font-size: clamp(1rem, 2vw, 1.25rem);
     line-height: 1.6;
 }
+
 /* ======================= NETWORKS ======================= */
+
 .networks {
     padding: 80px 60px;
 }
+
 .networks .section-title {
     color: #111;
     font-size: clamp(2.5rem, 5vw, 4rem);
     font-weight: 500;
-    text-align: left;
+    text-align: center;
     margin-bottom: 40px;
 }
+
 .network-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 32px;
 }
+
 .network-card {
     background: #F5F2EA;
     border: 4px solid #155362;
@@ -82,6 +101,7 @@
     align-items: center;
     text-align: center;
 }
+
 .network-card img {
     width: 100%;
     max-width: 260px;
@@ -90,24 +110,30 @@
     aspect-ratio: 4 / 3;
     object-fit: cover;
 }
+
 .network-card h3 {
     font-size: 1.5rem;
     margin-bottom: 8px;
 }
+
 .network-card p {
     line-height: 1.5;
     margin-bottom: 8px;
 }
+
 /* ======================= TIMELINE ======================= */
+
 .timeline {
     padding: 60px 60px 40px;
     background: #FAF2DE;
 }
+
 .timeline h3 {
     font-size: clamp(1.75rem, 4vw, 2.5rem);
     text-align: center;
     margin-bottom: 32px;
 }
+
 .timeline-list {
     display: flex;
     flex-direction: column;
@@ -115,6 +141,7 @@
     max-width: 520px;
     margin: 0 auto;
 }
+
 .timeline-item {
     padding: 12px 20px;
     border: 3px solid #111;
@@ -123,75 +150,99 @@
     font-weight: 700;
     transition: transform .15s ease;
 }
+
 .timeline-item:hover {
     transform: translate(-3px, -3px);
 }
+
 /* ======================= CURATOR ======================= */
+
 .curator {
     background: #F2C6A0;
     padding: 60px;
 }
+
 .curator h3 {
     font-size: clamp(1.75rem, 4vw, 2.5rem);
     margin-bottom: 16px;
 }
+
 .curator p {
     font-size: clamp(1rem, 2vw, 1.25rem);
     line-height: 1.6;
     max-width: 720px;
 }
+
 /* ======================= TABLET ======================= */
+
 @media (max-width: 1100px) {
+
     .hero-main {
         flex-direction: column;
         padding: 40px 32px;
         gap: 40px;
     }
+
     .meme-collage {
         width: 100%;
     }
+
     .hero-text {
         text-align: right;
         max-width: 700px;
         width: 100%;
         flex-basis: auto;
     }
+
     .intro {
         padding: 40px 32px;
     }
+
     .networks {
         padding: 60px 32px;
     }
+
     .network-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
     .timeline {
         padding: 40px 32px;
     }
+
     .curator {
         padding: 40px 32px;
     }
 }
+
 /* ======================= MOBILE ======================= */
+
 @media (max-width: 768px) {
+
     .hero-main {
         padding: 40px 24px;
     }
+
     .hero-text h1 {
         font-size: clamp(2.5rem, 10vw, 4rem);
     }
+
     .intro {
         padding: 40px 24px;
     }
+
     .networks {
         padding: 60px 24px;
     }
+
     .network-grid {
         grid-template-columns: 1fr;
     }
+
     .timeline {
         padding: 40px 24px;
     }
+
     .curator {
         padding: 40px 24px;
     }
