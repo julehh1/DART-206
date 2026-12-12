@@ -29,7 +29,7 @@ body {
             rgba(255,255,255,.5),
             rgba(255,255,255,.5)
         ),
-        url("/images/hero_bg.png");
+        url("../images/hero_bg.png");
 
     background-size: cover;
     background-position: center 75%;
