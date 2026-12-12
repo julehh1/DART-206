@@ -7,31 +7,41 @@
 
 
 .hero-main {
-    background: #C7B8E2;
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, .65),
+            rgba(255, 255, 255, .65)
+        ),
+        url("../images/meme_bg3.jpg");
+    background-size: cover;
+    background-position: center 75%;
+    background-repeat: no-repeat;
 
     display: flex;
+    flex-direction: row-reverse;
     justify-content: space-between;
     align-items: center;
 
     padding: 50px 60px;
-    min-height: 500px;
+    height: 770px;
 
     gap: 60px;
 }
 
 .meme-collage {
     flex: 1;
+    display: flex;
+    justify-content: flex-end;
 }
 
 .meme-collage img {
     width: 100%;
     max-width: 700px;
-    align-items: center;
 }
 
 .hero-text {
-    flex: 0 1 600px;
-    text-align: right;
+    flex: 0 1 750px;
+    text-align: left;
 }
 
 .hero-text h1 {
@@ -42,22 +52,14 @@
     text-shadow: 5px 5px 0 white;
 }
 
-.hero-text p {
-    font-size: 24px;
-    margin-bottom: 32px;
-    max-width: 600px;
-    margin-left: auto;
-}
-
 .hero-text .retro-btn {
     width: fit-content;
-    margin-left: auto;
+    margin-left: 0;
 }
 
 /* ===================TIMELINE====================== */
 
 .timeline-section {
-    background: #F5F2EA;
     padding: 80px 60px;
 }
 
@@ -212,7 +214,7 @@
     }
 
     .hero-main {
-        flex-direction: column;
+        flex-direction: column-reverse;
     }
 
     .meme-collage {
@@ -220,8 +222,8 @@
     }
 
     .hero-text {
-        text-align: right;
-        max-width: 700px;
+        text-align: left;
+        max-width: 750px;
         width: 100%;
         flex-basis: auto;
     }
@@ -419,10 +421,6 @@
 
     .era h3 {
         margin-bottom: 12px;
-    }
-
-    .hero-text p {
-        font-size: 18px;
     }
 
     .timeline-section,

@@ -1,20 +1,31 @@
 /* ======================= HERO ======================= */
 
 .hero-main {
-    background: #FFD3B6;
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, .5),
+            rgba(255, 255, 255, .5)
+        ),
+        url("../images/social_bg2.jpg");
+    background-size: cover;
+    background-position: center 90%;
+    background-repeat: no-repeat;
 
     display: flex;
+    flex-direction: row-reverse;
     justify-content: space-between;
     align-items: center;
 
     padding: 50px 60px;
-    min-height: 500px;
+    height: 770px;
 
     gap: 60px;
 }
 
 .meme-collage {
     flex: 1;
+    display: flex;
+    justify-content: flex-end;
 }
 
 .meme-collage img {
@@ -25,8 +36,8 @@
 }
 
 .hero-text {
-    flex: 0 1 600px;
-    text-align: right;
+    flex: 0 1 750px;
+    text-align: left;
 }
 
 .hero-text h1 {
@@ -37,16 +48,9 @@
     text-shadow: 5px 5px 0 white;
 }
 
-.hero-text p {
-    font-size: 24px;
-    margin-bottom: 32px;
-    max-width: 600px;
-    margin-left: auto;
-}
-
 .hero-text .retro-btn {
     width: fit-content;
-    margin-left: auto;
+    margin-left: 0;
 }
 
 /* ======================= INTRO ======================= */
@@ -58,7 +62,7 @@
 .intro-content {
     max-width: 720px;
     margin: 0 auto;
-    text-align: center;
+    text-align: left;
 }
 
 .intro h3 {
@@ -81,7 +85,7 @@
     color: #111;
     font-size: clamp(2.5rem, 5vw, 4rem);
     font-weight: 500;
-    text-align: center;
+    text-align: left;
     margin-bottom: 40px;
 }
 
@@ -98,14 +102,14 @@
     padding: 20px;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    text-align: center;
+    align-items: flex-start;
+    text-align: left;
 }
 
 .network-card img {
     width: 100%;
     max-width: 260px;
-    margin: 0 auto 16px;
+    margin: 0 0 16px;
     border: 3px solid #111;
     aspect-ratio: 4 / 3;
     object-fit: cover;
@@ -130,7 +134,7 @@
 
 .timeline h3 {
     font-size: clamp(1.75rem, 4vw, 2.5rem);
-    text-align: center;
+    text-align: left;
     margin-bottom: 32px;
 }
 
@@ -162,23 +166,12 @@
     padding: 60px;
 }
 
-.curator h3 {
-    font-size: clamp(1.75rem, 4vw, 2.5rem);
-    margin-bottom: 16px;
-}
-
-.curator p {
-    font-size: clamp(1rem, 2vw, 1.25rem);
-    line-height: 1.6;
-    max-width: 720px;
-}
-
 /* ======================= TABLET ======================= */
 
 @media (max-width: 1100px) {
 
     .hero-main {
-        flex-direction: column;
+        flex-direction: column-reverse;
         padding: 40px 32px;
         gap: 40px;
     }
@@ -188,8 +181,8 @@
     }
 
     .hero-text {
-        text-align: right;
-        max-width: 700px;
+        text-align: left;
+        max-width: 750px;
         width: 100%;
         flex-basis: auto;
     }
