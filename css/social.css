@@ -3,8 +3,8 @@
 .hero-main {
     background-image:
         linear-gradient(
-            rgba(255, 255, 255, .5),
-            rgba(255, 255, 255, .5)
+            rgba(255, 255, 255, .75),
+            rgba(255, 255, 255, .75)
         ),
         url("../images/social_bg2.jpg");
     background-size: cover;
@@ -17,7 +17,7 @@
     align-items: center;
 
     padding: 50px 60px;
-    height: 770px;
+    min-height: 650px;    height: 770px;
 
     gap: 60px;
 }
@@ -46,6 +46,13 @@
     margin-bottom: 24px;
 
     text-shadow: 5px 5px 0 white;
+}
+
+.hero-text p {
+    font-size: 24px;
+    margin-bottom: 32px;
+    max-width: 600px;
+    margin-left: 0;
 }
 
 .hero-text .retro-btn {
@@ -164,6 +171,17 @@
 .curator {
     background: #F2C6A0;
     padding: 60px;
+}
+
+.curator h3 {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    margin-bottom: 16px;
+}
+
+.curator p {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    line-height: 1.6;
+    max-width: 720px;
 }
 
 /* ======================= TABLET ======================= */

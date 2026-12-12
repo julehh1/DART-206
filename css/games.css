@@ -3,8 +3,8 @@
 .hero-main {
     background-image:
         linear-gradient(
-            rgba(255, 255, 255, .5),
-            rgba(255, 255, 255, .5)
+            rgba(255, 255, 255, .75),
+            rgba(255, 255, 255, .75)
         ),
         url("../images/meme_bg2.png");
     background-size: cover;
@@ -56,7 +56,6 @@
 /* ======================= INTRO ======================= */
 
 .intro {
-    background: #FAF2DE;
     padding: 60px 60px 40px;
 }
 
@@ -126,7 +125,7 @@
 /* ======================= CURATOR ======================= */
 
 .curator {
-    background: #FAF2DE;
+    background: #F2C6A0;
     padding: 60px;
 }
 
@@ -195,5 +194,4 @@
     .curator {
         padding: 40px 24px;
     }
-
 }

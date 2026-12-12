@@ -9,8 +9,8 @@
 .hero-main {
     background-image:
         linear-gradient(
-            rgba(255, 255, 255, .65),
-            rgba(255, 255, 255, .65)
+            rgba(255, 255, 255, .80),
+            rgba(255, 255, 255, .80)
         ),
         url("../images/meme_bg3.jpg");
     background-size: cover;
@@ -60,6 +60,7 @@
 /* ===================TIMELINE====================== */
 
 .timeline-section {
+    background: #F5F2EA;
     padding: 80px 60px;
 }
 
